@@ -1,0 +1,13 @@
+{
+  "loss_history": [
+    1.985,
+    0.887,
+    0.877,
+    0.874
+  ],
+  "train_accuracy": 0.686,
+  "test_accuracy": 0.671,
+  "test_perplexity": 2.47,
+  "vocabulary_size": 114,
+  "samples": 25855
+}
